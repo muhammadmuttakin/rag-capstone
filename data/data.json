@@ -1,0 +1,29 @@
+{
+  "user": {
+    "id": 1,
+    "name": "Budi",
+    "learning_path": "AI Engineer",
+    "courses": [
+      {
+        "course_id": 1,
+        "course_name": "Memulai Pemrograman dengan Python",
+        "progress": 100
+      },
+      {
+        "course_id": 2,
+        "course_name": "Belajar Machine Learning untuk Pemula",
+        "progress": 100
+      },
+      {
+        "course_id": 3,
+        "course_name": "Belajar Fundamental Deep Learning",
+        "progress": 60
+      },
+      {
+        "course_id": 4,
+        "course_name": "Machine Learning Terapan",
+        "progress": 30
+      }
+    ]
+  }
+}
